@@ -1,0 +1,14 @@
+C:\Users\fimka\source\repos\instrumental2\instrumental2\bin\Debug\net9.0\instrumental2.exe
+C:\Users\fimka\source\repos\instrumental2\instrumental2\bin\Debug\net9.0\instrumental2.deps.json
+C:\Users\fimka\source\repos\instrumental2\instrumental2\bin\Debug\net9.0\instrumental2.runtimeconfig.json
+C:\Users\fimka\source\repos\instrumental2\instrumental2\bin\Debug\net9.0\instrumental2.dll
+C:\Users\fimka\source\repos\instrumental2\instrumental2\bin\Debug\net9.0\instrumental2.pdb
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\instrumental2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\instrumental2.AssemblyInfoInputs.cache
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\instrumental2.AssemblyInfo.cs
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\instrumental2.csproj.CoreCompileInputs.cache
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\instrumental2.dll
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\refint\instrumental2.dll
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\instrumental2.pdb
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\instrumental2.genruntimeconfig.cache
+C:\Users\fimka\source\repos\instrumental2\instrumental2\obj\Debug\net9.0\ref\instrumental2.dll
